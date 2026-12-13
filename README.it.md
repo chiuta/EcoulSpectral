@@ -113,7 +113,7 @@ nuova opzione **WAV a 24 bit** per il risultato e i clip degli eventi (casella a
 
 ## Licenza
 
-MIT per il codice e la struttura dell'applicazione — vedi il file `LICENSE`. Le eventuali librerie di terze parti incluse nel file mantengono le proprie licenze. Il file di prova `esantion-muzica-voce.wav` non fa parte di questa dedica; i diritti su di esso restano riservati fino a una dichiarazione separata.
+Apache-2.0 per il codice e la struttura dell'applicazione — vedi il file `LICENSE`. Le eventuali librerie di terze parti incluse nel file mantengono le proprie licenze. Il file di prova `esantion-muzica-voce.wav` non fa parte di questa dedica; i diritti su di esso restano riservati fino a una dichiarazione separata.
 
 ## Autore
 

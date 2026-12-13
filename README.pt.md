@@ -113,7 +113,7 @@ nova opção **WAV de 24 bits** para o resultado e os clipes de eventos (caixa j
 
 ## Licença
 
-MIT para o código e a estrutura da aplicação — ver o ficheiro `LICENSE`. As eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças. O ficheiro de teste `esantion-muzica-voce.wav` não faz parte desta dedicatória; os direitos sobre ele permanecem reservados até uma declaração separada.
+Apache-2.0 para o código e a estrutura da aplicação — ver o ficheiro `LICENSE`. As eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças. O ficheiro de teste `esantion-muzica-voce.wav` não faz parte desta dedicatória; os direitos sobre ele permanecem reservados até uma declaração separada.
 
 ## Autor
 

@@ -113,7 +113,7 @@ new **24-bit WAV** option for the result and event clips (checkbox next to the d
 
 ## License
 
-MIT for the app's code and structure — see the `LICENSE` file. Any third-party libraries included in the file keep their own licenses. The sample file `esantion-muzica-voce.wav` is not part of this dedication; the rights to it remain reserved until a separate declaration.
+Apache-2.0 for the app's code and structure — see the `LICENSE` file. Any third-party libraries included in the file keep their own licenses. The sample file `esantion-muzica-voce.wav` is not part of this dedication; the rights to it remain reserved until a separate declaration.
 
 ## Author
 

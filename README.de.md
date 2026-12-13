@@ -113,7 +113,7 @@ neue Option **24-Bit-WAV** für das Ergebnis und die Ereignis-Clips (Kontrollkä
 
 ## Lizenz
 
-MIT für den Code und die Struktur der App — siehe Datei `LICENSE`. Eventuell in die Datei eingebundene Bibliotheken von Drittanbietern behalten ihre eigenen Lizenzen. Die Testdatei `esantion-muzica-voce.wav` ist nicht Teil dieser Widmung; die Rechte daran bleiben bis zu einer gesonderten Erklärung vorbehalten.
+Apache-2.0 für den Code und die Struktur der App — siehe Datei `LICENSE`. Eventuell in die Datei eingebundene Bibliotheken von Drittanbietern behalten ihre eigenen Lizenzen. Die Testdatei `esantion-muzica-voce.wav` ist nicht Teil dieser Widmung; die Rechte daran bleiben bis zu einer gesonderten Erklärung vorbehalten.
 
 ## Autor
 
