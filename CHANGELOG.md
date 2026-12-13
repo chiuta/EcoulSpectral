@@ -2,6 +2,10 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH.
 
+
+## Unreleased
+- a11y: forced-colors focus ring, no smooth scroll under reduced motion; test tests/a11y-css.test.mjs.
+
 ## 2.2.5 — 2026-12-13
 
 - SEO: `<title>` descriptiv și descriere de sub 160 de caractere, mutate la începutul `<head>`; `og:image` și `og:url` indică acum domeniul propriu (nu adresa github.io, care redirecționează); adăugate `canonical`, JSON-LD `WebApplication`, `meta referrer`, `robots.txt` și `sitemap.xml`
