@@ -17,8 +17,8 @@
   "storageKeys": [
     "ecoulSpectral.settings.v1"
   ],
-  "sizeBytes": 1055936,
-  "sha256": "36022fa303c09e3a87f6e51c282152b80883e53bb09415854de132e918e15d00",
+  "sizeBytes": 1057537,
+  "sha256": "79054bfbdf2f65229e971a8bbb3c36e058f5647088f19cde9bc09ee271c1f56d",
   "csp": {
     "present": true,
     "directives": {
