@@ -17,13 +17,13 @@
   "storageKeys": [
     "ecoulSpectral.settings.v1"
   ],
-  "sizeBytes": 1058872,
-  "sha256": "82e3bf9a0ceaeae7987ea6cfb85ebdd846b1887363e5fc7d5efed2085860655c",
+  "sizeBytes": 1061310,
+  "sha256": "4a2d88a0aaf20511d4241dc76080327c44d5b7ef6334303d88e7ad8d63c06fe8",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×9",
+      "script-src": "sha256×10",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "media-src": "blob: data:",
