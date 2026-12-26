@@ -2,6 +2,10 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH.
 
+## 2.3.0 — 2026-12-26
+
+- Actualizare automată v2: bara „Este disponibilă o versiune nouă” apare în cele 8 limbi ale interfeței, versiunea nouă se caută la deschidere și la revenirea în filă, iar orice republicare a paginii (nu doar schimbarea numărului de versiune) e detectată; pagina se reîncarcă doar după „Actualizează”.
+
 ## 2.2.5 — 2026-12-13
 
 - SEO: `<title>` descriptiv și descriere de sub 160 de caractere, mutate la începutul `<head>`; `og:image` și `og:url` indică acum domeniul propriu (nu adresa github.io, care redirecționează); adăugate `canonical`, JSON-LD `WebApplication`, `meta referrer`, `robots.txt` și `sitemap.xml`

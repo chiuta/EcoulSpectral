@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "ecoulspectral",
   "name": "Ecoul Spectral — separă un sunet de o voce, chirurgical, direct în browser",
-  "version": "2.2.5",
-  "updated": "2026-12-13",
+  "version": "2.3.0",
+  "updated": "2026-12-26",
   "description": "Editor de spectrogramă offline: separi un sunet de o voce, izolezi sau elimini regiuni timp–frecvență, reduci zgomotul și exporți WAV. Fără cont.",
   "egress": [],
   "permissions": [
@@ -17,8 +17,8 @@
   "storageKeys": [
     "ecoulSpectral.settings.v1"
   ],
-  "sizeBytes": 1066305,
-  "sha256": "1fc173f669d6313f171f2c2c6c77fb1e19ed5909883050ec4d24feeddbf2329f",
+  "sizeBytes": 1066984,
+  "sha256": "646aac7c4f7e63905fee064288400bab96c7e785f91b12f8852abdf349e4cd72",
   "csp": {
     "present": true,
     "directives": {
